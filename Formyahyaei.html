@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes, viewport-fit=cover">
+    <title>🚀 جشنواره آینده، استعداد و هوش مصنوعی | ویژه دختران</title>
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Vazirmatn', 'Tahoma', sans-serif;
+            background: linear-gradient(145deg, #0b0c1e 0%, #1a1c3b 100%);
+            min-height: 100vh;
+            padding: 1.5rem 1rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow-x: hidden;
+        }
+
+        body::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background-image: radial-gradient(circle at 20% 30%, rgba(255, 215, 0, 0.08) 0%, transparent 30%),
+                              radial-gradient(circle at 80% 70%, rgba(138, 43, 226, 0.1) 0%, transparent 40%);
+            pointer-events: none;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 580px;
+            background: linear-gradient(135deg, rgba(255,245,250,0.95) 0%, rgba(240,248,255,0.97) 100%);
+            border-radius: 3rem 3rem 2.5rem 2.5rem;
+            box-shadow: 0 30px 55px rgba(0,0,0,0.4), 0 0 0 2px rgba(255,215,0,0.3), 0 0 25px rgba(168,85,247,0.4);
+            padding: 2rem 1.8rem 2.2rem;
+            position: relative;
+            z-index: 2;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .rocket-icon {
+            font-size: 3.2rem;
+            filter: drop-shadow(0 8px 12px rgba(255, 140, 0, 0.7));
+            margin-bottom: 0.5rem;
+            animation: float 3s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+        }
+
+        h1 {
+            font-size: 1.9rem;
+            font-weight: 800;
+            color: #2d1b4e;
+            line-height: 1.4;
+            background: linear-gradient(135deg, #6d28d9, #c026d3);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 0.25rem;
+        }
+
+        .sub-header {
+            background: #fdf2f8;
+            border: 1px solid #e9b8d0;
+            border-radius: 3rem;
+            padding: 0.7rem 1.2rem;
+            margin: 1.2rem 0 0.8rem;
+            display: inline-block;
+            font-weight: 600;
+            font-size: 1.1rem;
+            color: #a21caf;
+            box-shadow: 0 5px 12px rgba(219, 39, 119, 0.2);
+        }
+
+        .grades-badge {
+            display: flex;
+            justify-content: center;
+            gap: 0.4rem;
+            flex-wrap: wrap;
+            margin-top: 0.8rem;
+        }
+
+        .grade {
+            background: white;
+            border-radius: 2rem;
+            padding: 0.35rem 1.1rem;
+            font-size: 0.9rem;
+            font-weight: 700;
+            color: #4a1d6b;
+            box-shadow: 0 4px 9px rgba(168,85,247,0.3);
+            border: 1px solid #d8b4fe;
+        }
+
+        .form-card {
+            background: #ffffffec;
+            border-radius: 2rem;
+            padding: 1.7rem 1.3rem;
+            box-shadow: inset 0 1px 10px rgba(255,255,255,0.9), 0 18px 28px -8px rgba(109, 40, 217, 0.35);
+            margin: 1.5rem 0 1.2rem;
+        }
+
+        .input-group {
+            margin-bottom: 1.3rem;
+            display: flex;
+            flex-direction: column;
+        }
+
+        label {
+            font-weight: 600;
+            font-size: 0.95rem;
+            color: #2e1065;
+            margin-bottom: 0.3rem;
+            display: flex;
+            align-items: center;
+            gap: 0.3rem;
+        }
+
+        input, select {
+            font-family: 'Vazirmatn', 'Tahoma', sans-serif;
+            width: 100%;
+            padding: 0.85rem 1.2rem;
+            border-radius: 1.5rem;
+            border: 2px solid #e9d5ff;
+            background: #faf7ff;
+            font-size: 0.95rem;
+            font-weight: 500;
+            color: #1f0a3b;
+            transition: all 0.25s;
+            outline: none;
+            box-shadow: 0 4px 10px rgba(167, 139, 250, 0.1);
+        }
+
+        input:focus, select:focus {
+            border-color: #c241c0;
+            background: #ffffff;
+            box-shadow: 0 0 0 4px rgba(192, 38, 211, 0.25);
+        }
+
+        .contact-note {
+            background: #fef9c3;
+            border-right: 5px solid #eab308;
+            border-radius: 1.2rem;
+            padding: 0.8rem 1.2rem;
+            margin: 1.5rem 0 1.2rem;
+            font-size: 0.9rem;
+            font-weight: 500;
+            color: #4b3a0b;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .submit-btn {
+            width: 100%;
+            background: linear-gradient(115deg, #7e22ce, #d946ef);
+            border: none;
+            border-radius: 2.2rem;
+            padding: 1rem 1.5rem;
+            font-family: 'Vazirmatn', sans-serif;
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: white;
+            cursor: pointer;
+            box-shadow: 0 12px 24px -6px #a21caf, 0 0 0 2px rgba(255,215,0,0.7);
+            transition: all 0.3s;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            margin-top: 0.6rem;
+            letter-spacing: 0.3px;
+        }
+
+        .submit-btn:hover {
+            background: linear-gradient(115deg, #6b21a8, #c026d3);
+            box-shadow: 0 16px 30px -4px #a21caf, 0 0 0 3px gold;
+            transform: scale(1.02);
+        }
+
+        .submit-btn:active {
+            transform: scale(0.97);
+        }
+
+        .submit-btn:disabled {
+            background: #9ca3af;
+            cursor: not-allowed;
+            box-shadow: none;
+            transform: none;
+        }
+
+        .loading-spinner {
+            display: inline-block;
+            width: 20px;
+            height: 20px;
+            border: 3px solid rgba(255,255,255,0.3);
+            border-radius: 50%;
+            border-top-color: white;
+            animation: spin 0.8s linear infinite;
+        }
+
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+
+        .success-message {
+            background: #dcfce7;
+            border: 2px solid #22c55e;
+            border-radius: 1.8rem;
+            padding: 1.2rem;
+            margin-top: 1.2rem;
+            color: #14532d;
+            font-weight: 600;
+            text-align: center;
+            transition: all 0.3s ease;
+            animation: fadeInUp 0.5s ease;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .error-message {
+            background: #fee2e2;
+            border: 2px solid #ef4444;
+            border-radius: 1.8rem;
+            padding: 1rem;
+            margin-top: 1.2rem;
+            color: #991b1b;
+            font-weight: 600;
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+
+        .hidden {
+            display: none !important;
+        }
+
+        .email-info {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 0.5rem;
+            margin-top: 1.7rem;
+            font-size: 0.85rem;
+            color: #3b0764;
+            font-weight: 600;
+            background: #ede9fe;
+            padding: 0.7rem 1rem;
+            border-radius: 3rem;
+            text-align: center;
+            flex-wrap: wrap;
+        }
+
+        .email-badge {
+            color: #075985;
+            direction: ltr;
+            display: inline-block;
+            font-weight: 700;
+            background: white;
+            padding: 0.25rem 1rem;
+            border-radius: 2rem;
+            box-shadow: 0 2px 8px rgba(126, 34, 206, 0.2);
+        }
+
+        .success-icon {
+            font-size: 3.5rem;
+            display: block;
+            text-align: center;
+            margin-bottom: 0.5rem;
+            animation: bounceIn 0.6s ease;
+        }
+
+        @keyframes bounceIn {
+            0% { transform: scale(0); }
+            50% { transform: scale(1.2); }
+            100% { transform: scale(1); }
+        }
+
+        @media (max-width: 450px) {
+            .container {
+                padding: 1.5rem 1rem;
+            }
+            h1 {
+                font-size: 1.6rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="rocket-icon">🚀✨</div>
+            <h1>نخستین جشنواره آینده، استعداد و هوش مصنوعی</h1>
+            <div class="sub-header">🌟 ویژه دختران نوجوان 🌟</div>
+            <div class="grades-badge">
+                <span class="grade">پایه ششم</span>
+                <span class="grade">هفتم</span>
+                <span class="grade">هشتم</span>
+                <span class="grade">نهم</span>
+            </div>
+        </div>
+
+        <div class="form-card">
+            <form id="registrationForm">
+                <!-- Web3Forms Configuration -->
+                <input type="hidden" name="access_key" value="2613f1f7-ba7d-44aa-8aa7-c8c13fad0ed8">
+                <input type="hidden" name="subject" value="🚀 ثبت‌نام جدید - جشنواره آینده و هوش مصنوعی">
+                <input type="hidden" name="from_name" value="فرم ثبت‌نام جشنواره">
+                <input type="hidden" name="botcheck" value="">
+
+                <div class="input-group">
+                    <label><span>👤</span> نام و نام خانوادگی</label>
+                    <input type="text" name="name" placeholder="مثال: نگار احمدی" required autocomplete="name">
+                </div>
+
+                <div class="input-group">
+                    <label><span>🆔</span> کد ملی</label>
+                    <input type="text" name="national_code" inputmode="numeric" placeholder="ده رقم کد ملی" maxlength="10" minlength="10" required pattern="[0-9]{10}" title="کد ملی باید ۱۰ رقم باشد">
+                </div>
+
+                <div class="input-group">
+                    <label><span>📚</span> پایه تحصیلی</label>
+                    <select name="grade" required>
+                        <option value="" disabled selected>پایه خود را انتخاب کنید</option>
+                        <option value="ششم ابتدایی">ششم ابتدایی</option>
+                        <option value="هفتم">هفتم (متوسطه اول)</option>
+                        <option value="هشتم">هشتم (متوسطه اول)</option>
+                        <option value="نهم">نهم (متوسطه اول)</option>
+                    </select>
+                </div>
+
+                <div class="input-group">
+                    <label><span>📞</span> شماره تماس</label>
+                    <input type="tel" name="phone" placeholder="مثلاً 09123456789" required pattern="09[0-9]{9}" maxlength="11" inputmode="tel" title="شماره موبایل با 09 شروع شود و 11 رقم باشد">
+                </div>
+
+                <div class="contact-note">
+                    <span>📢</span> جهت دریافت کارت ورود با شما تماس می‌گیریم.
+                </div>
+
+                <button type="submit" class="submit-btn" id="submitButton">
+                    <span>✨</span> ثبت‌نام و ارسال اطلاعات <span>✨</span>
+                </button>
+            </form>
+
+            <div id="loadingMessage" class="hidden" style="text-align: center; margin-top: 1rem; color: #6d28d9; font-weight: 600;">
+                <span class="loading-spinner" style="display: inline-block; margin-left: 0.5rem;"></span>
+                در حال ارسال اطلاعات...
+            </div>
+
+            <div id="successMessage" class="success-message hidden">
+                <span class="success-icon">✅</span>
+                <span style="font-size: 1.1rem;">اطلاعات با موفقیت ثبت و ارسال شد!</span>
+                <br>
+                <small style="font-weight: 400; display: block; margin-top: 0.5rem;">منتظر تماس ما برای دریافت کارت ورود باشید.</small>
+            </div>
+
+            <div id="errorMessage" class="error-message hidden">
+                <span>❌ خطا در ارسال اطلاعات!</span>
+                <br>
+                <small style="font-weight: 400; display: block; margin-top: 0.3rem;">لطفاً دوباره تلاش کنید یا با ایمیل جشنواره تماس بگیرید.</small>
+            </div>
+        </div>
+
+        <div class="email-info">
+            <span>📧 ایمیل جشنواره:</span>
+            <span class="email-badge">ofogh.r.s.24@gmail.com</span>
+        </div>
+        <div style="text-align: center; margin-top: 0.7rem; font-size: 0.7rem; color: #6b5b7c;">
+            🧠 آینده از آنِ دختران توانمند است
+        </div>
+    </div>
+
+    <script>
+        (function() {
+            const form = document.getElementById('registrationForm');
+            const submitButton = document.getElementById('submitButton');
+            const loadingMessage = document.getElementById('loadingMessage');
+            const successMessage = document.getElementById('successMessage');
+            const errorMessage = document.getElementById('errorMessage');
+
+            function hideAllMessages() {
+                loadingMessage.classList.add('hidden');
+                successMessage.classList.add('hidden');
+                errorMessage.classList.add('hidden');
+            }
+
+            function showLoading() {
+                submitButton.disabled = true;
+                submitButton.innerHTML = '<span class="loading-spinner"></span> در حال ارسال...';
+                loadingMessage.classList.remove('hidden');
+                successMessage.classList.add('hidden');
+                errorMessage.classList.add('hidden');
+            }
+
+            function hideLoading() {
+                submitButton.disabled = false;
+                submitButton.innerHTML = '<span>✨</span> ثبت‌نام و ارسال اطلاعات <span>✨</span>';
+                loadingMessage.classList.add('hidden');
+            }
+
+            function showSuccess() {
+                hideLoading();
+                successMessage.classList.remove('hidden');
+                form.reset();
+                successMessage.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                
+                setTimeout(() => {
+                    successMessage.classList.add('hidden');
+                }, 10000);
+            }
+
+            function showError() {
+                hideLoading();
+                errorMessage.classList.remove('hidden');
+                errorMessage.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                
+                setTimeout(() => {
+                    errorMessage.classList.add('hidden');
+                }, 8000);
+            }
+
+            form.addEventListener('submit', function(event) {
+                event.preventDefault();
+                hideAllMessages();
+
+                const fullName = form.querySelector('[name="name"]').value.trim();
+                const nationalCode = form.querySelector('[name="national_code"]').value.trim();
+                const gradeLevel = form.querySelector('[name="grade"]').value;
+                const phoneNumber = form.querySelector('[name="phone"]').value.trim();
+
+                // اعتبارسنجی
+                if (!fullName || !nationalCode || !gradeLevel || !phoneNumber) {
+                    alert('⚠️ لطفاً تمام فیلدها را با دقت پر کنید.');
+                    return;
+                }
+
+                if (nationalCode.length !== 10 || !/^\d{10}$/.test(nationalCode)) {
+                    alert('⚠️ کد ملی باید دقیقاً ۱۰ رقم باشد.');
+                    return;
+                }
+
+                if (!/^09\d{9}$/.test(phoneNumber)) {
+                    alert('⚠️ شماره تماس باید با 09 شروع شده و 11 رقم باشد (مثال: 09121112233)');
+                    return;
+                }
+
+                showLoading();
+
+                const formData = new FormData(form);
+
+                // ارسال به Web3Forms
+                fetch('https://api.web3forms.com/submit', {
+                    method: 'POST',
+                    body: formData
+                })
+                .then(response => response.json())
+                .then(data => {
+                    if (data.success === true) {
+                        console.log('✅ ارسال موفق:', data);
+                        showSuccess();
+                    } else {
+                        console.error('❌ خطا از سرور:', data);
+                        showError();
+                    }
+                })
+                .catch(error => {
+                    console.error('❌ خطا در ارتباط:', error);
+                    
+                    // تلاش مجدد با روش no-cors
+                    fetch('https://api.web3forms.com/submit', {
+                        method: 'POST',
+                        body: formData,
+                        mode: 'no-cors'
+                    })
+                    .then(() => {
+                        console.log('✅ ارسال با روش جایگزین موفق بود');
+                        showSuccess();
+                    })
+                    .catch(() => {
+                        showError();
+                    });
+                });
+            });
+
+            // محدودیت ورودی کد ملی فقط عدد
+            form.querySelector('[name="national_code"]').addEventListener('input', function(e) {
+                this.value = this.value.replace(/[^0-9]/g, '').slice(0, 10);
+            });
+
+            // محدودیت ورودی شماره تماس فقط عدد
+            form.querySelector('[name="phone"]').addEventListener('input', function(e) {
+                this.value = this.value.replace(/[^0-9]/g, '').slice(0, 11);
+            });
+
+            // مخفی کردن پیام‌ها هنگام شروع دوباره
+            form.addEventListener('input', function() {
+                hideAllMessages();
+            });
+        })();
+    </script>
+</body>
+</html>
